@@ -35,6 +35,26 @@ Instead: **domain-stratified expert evaluation.**
 
 This reframes AI evaluation as a profession — not crowdwork, but curatorial judgment.
 
+## Why This Matters: Labor and the Meritocracy Question
+
+This proposal has an uncomfortable implication: it reintroduces meritocracy.
+
+If expert evaluators are selected by demonstrated taste, then the people with the most cultivated judgment become the ones who shape AI — and get paid for it. That is not equality. But the alternative deserves scrutiny too.
+
+AI that replaces everyone "fairly" does not produce a fair world. It produces a world where a person who spent their life developing mastery in film, music, or writing is told to collect a basic income check alongside everyone else — their years of work rendered indistinguishable from no effort at all. That is its own form of violence.
+
+The question is not whether meritocracy returns. It is whether the meritocracy that emerges serves something real — people whose judgment actually improves what AI produces — or merely consolidates power for the already powerful.
+
+This proposal leans toward the former. It is not without risk.
+
+## Why Slop Is the Core Problem
+
+AI gets called "slop" not because it is technically wrong. It gets called slop because it fails to understand what humans find interesting.
+
+Creativity is not random novelty. It is pattern recognition at a high level — knowing which clichés still land, which deviations feel earned, which moves surprise without losing the thread. These are learnable patterns. They have always been learnable. What is missing is the right teacher.
+
+If you train AI with evaluators who actually have taste, creativity becomes a tractable problem. Not fully solved — but tractable. The world runs on clichés that work. That is a constraint, not a failure. Work within it well, and you have something.
+
 ## What This Is Not
 
 This is not a complete solution. It is an idea for partially addressing the median convergence problem — a direction, not a system.
